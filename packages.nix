@@ -22,6 +22,7 @@ let
         config = {
           allowBroken = true;
           allowUnfree = true;
+          problems.handlers."gtk+".broken = "warn";
         };
       };
 
