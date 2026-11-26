@@ -130,7 +130,8 @@ manual `attic push` step in the normal workflow, so cache checking, building, an
 uploading stay in one pass.
 
 Reports measure Attic contents only. If an output is already available from an
-upstream substituter such as `cache.nixos.org`, Nix downloads it instead of
+upstream substituter such as `cache.nixos.org` or `rstats-on-nix.cachix.org`
+(which `weekly-missing.sh` adds explicitly), Nix downloads it instead of
 building it and `--attic-ignore-upstream-cache-filter` ensures that it is still
 uploaded to Attic. It is therefore no longer reported missing after the upload
 completes.

@@ -6,6 +6,10 @@ cd "$DIR"
 
 CACHE="${CACHE:-r-packages}"
 CACHE_URL="${CACHE_URL:-https://osmzhlab.uni-muenster.de:4949/r-packages}"
+# rstats-on-nix publishes prebuilt R and popular R packages for each rix date here.
+# NIX_CONF_DIR below replaces /etc/nix/nix.conf, so it must be listed explicitly.
+RIX_CACHE_URL="${RIX_CACHE_URL:-https://rstats-on-nix.cachix.org}"
+RIX_CACHE_KEY="${RIX_CACHE_KEY:-rstats-on-nix.cachix.org-1:vdiiVgocg6WeJrODIqdprZRUrhi1JzhBnXv7aWI6+F0=}"
 ATTIC_DATABASE="${ATTIC_DATABASE:-${ATTIC_DB:-postgresql:///attic?host=/var/run/postgresql}}"
 NIX="${NIX:-/nix/var/nix/profiles/default/bin/nix}"
 NIX_STORE="${NIX_STORE:-/nix/var/nix/profiles/default/bin/nix-store}"
@@ -42,8 +46,8 @@ PREV_MISSING_NAMES="$TMPDIR/previous-missing-packages.txt"
 mkdir -p "$LOGDIR" "$NIX_CONF_DIR"
 cat >"$NIX_CONF_DIR/nix.conf" <<NIXCONF
 experimental-features = nix-command flakes
-extra-substituters = $CACHE_URL
-extra-trusted-public-keys = r-packages:Op7Q3XME8az4XNcP1clupGw4ZbuaguBw+sUziweqpTY=
+extra-substituters = $CACHE_URL $RIX_CACHE_URL
+extra-trusted-public-keys = r-packages:Op7Q3XME8az4XNcP1clupGw4ZbuaguBw+sUziweqpTY= $RIX_CACHE_KEY
 narinfo-cache-negative-ttl = 0
 NIXCONF
 export NIX_CONF_DIR
