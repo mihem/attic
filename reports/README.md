@@ -17,6 +17,7 @@
 | [`2026-10-05`](2026-10-05/) | 33857 | 33857 | 0 | 1198 |
 | [`2026-10-13`](2026-10-13/) | 33945 | 33945 | 0 | 1203 |
 | [`2026-11-16`](2026-11-16/) | 34439 | 34439 | 0 | 1178 |
+| [`2026-11-23`](2026-11-23/) | 34296 | 34296 | 0 | 1382 |
 
 Each date directory contains `available.txt`, `available-store-paths.tsv`, `missing.txt`, `blacklisted.txt`, `summary.json`, and `pins.json`.
 Per-date `summary.json` and `pins.json` include the source pins used for that cache run.
