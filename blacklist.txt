@@ -13,6 +13,9 @@ AffyExpress
 AffyTiling
 AirSensor
 AlphaHull3D
+AnVIL
+AnVILPublish
+AnVILWorkflow
 AnaCoDa
 AneuFinder
 AneuFinderData
@@ -44,6 +47,7 @@ BRugs
 BTIME
 BTSPAS
 BaHZING
+BamScale
 BayLum
 BaySIC
 BayesCACE
@@ -63,7 +67,9 @@ BiRewire
 BinQuasi
 BioIndex
 BioTrajectory
+BiocAzul
 BiocInstaller
+BiocMaintainerApp
 Biolinv
 BitSeq
 Bmix
@@ -79,6 +85,7 @@ CINdex
 CKMRpop
 CNAnorm
 CNPBayes
+CNVRanger
 CNVrd2
 CNVtools
 COHCAP
@@ -87,23 +94,23 @@ COMPASS
 CONFESS
 CORElearn
 CRF
-CRISPRseek
 CTexploreR
 CVarE
 CancerInSilico
 CancerMutationAnalysis
 CausalKinetiX
 CellScore
+Cepo
 ChIC
 ChIC.data
 ChIPComp
 ChIPtest
 CityWaterBalance
-ClustIRR
 ClustMMDD
 CoDaLoMic
 CoSIAdata
 CohensdpLibrary
+CompCausal
 CompRandFld
 Compack
 ConR
@@ -111,10 +118,10 @@ CopyNumber450k
 CopyNumber450kData
 Corbi
 CrypticIBDcheck
+CySA
 CytoTree
 DBChIP
 DChIPRep
-DEP
 DOQTL
 DSsim
 DatAssim
@@ -129,6 +136,7 @@ DesignLibrary
 Director
 DistributionFitR
 DmelSGI
+DuoClustering2018
 EBASE
 EBglmnet
 ECctmc
@@ -148,12 +156,18 @@ FRESHD
 FairMclus
 FeNEU
 FindMyFriends
+FlowSorted.Blood.450k
+FlowSorted.DLPFC.450k
 FluvialTracer
 FourCSeq
 FunciSNP
 GADMTools
 GAPGOM
+GBScleanR
 GCSConnection
+GDSAnnotator
+GDSArray
+GENESIS
 GEOexplorer
 GGBase
 GGEBiplotGUI
@@ -161,11 +175,10 @@ GGdata
 GGtools
 GISSB
 GLIDE
-GOfuncR
+GNOSIS
 GOsummaries
 GOxploreR
-GSABenchmark
-GUIDEseq
+GSEAlens
 GWmodelVis
 GaMaBioMD
 GenKern
@@ -188,6 +201,7 @@ HMP2Data
 HPO.db
 HTSanalyzeR
 Harshlight
+HiBED
 HiLDA
 HierO
 HilbertVisGUI
@@ -434,6 +448,7 @@ QuartPAC
 QuasiSeq
 R2SWF
 R2jags
+RAIDS
 RBioinf
 RCPmod
 RCassandra
@@ -454,6 +469,15 @@ RSAlgaeR
 RSCABS
 RSIP
 RSurvey
+RTCGA.CNV
+RTCGA.PANCAN12
+RTCGA.RPPA
+RTCGA.clinical
+RTCGA.mRNA
+RTCGA.methylation
+RTCGA.miRNASeq
+RTCGA.mutations
+RTCGA.rnaseq
 RWebServices
 RamiGO
 RandomFields
@@ -464,7 +488,6 @@ Rblpapi
 RbowtieCuda
 Rcade
 Rchemcpp
-RcisTarget
 RcmdrPlugin.BiclustGUI
 RcmdrPlugin.RMTCJags
 RcmdrPlugin.sutteForecastR
@@ -493,6 +516,7 @@ Rtreemix
 RxODE
 S3VS
 SAEforest
+SAIGEgds
 SAME
 SARC
 SASxport
@@ -523,7 +547,9 @@ SamplerCompare
 ScISI
 SeerMapper
 SenTinMixt
+SeqArray
 SeqFeatR
+SeqVarTools
 SigFuge
 SimBindProfiles
 SimRAD
@@ -544,6 +570,7 @@ SurvGSD
 SurviMChd
 SwarmSVM
 SwimR
+SynExtend
 TDARACNE
 TOmicsVis
 TSSi
@@ -569,13 +596,12 @@ UScancer
 UScensus2000cdp
 UScensus2000tract
 UScensus2010
-Ularcirc
 VARDetect
 VARsignR
 VCFArrow
+VariantExperiment
 VecStatGraphs3D
 VectrixDB
-Watersheds
 XNAString
 Xmisc
 abn
@@ -630,6 +656,7 @@ beachmat.tiledb
 beanz
 beautils
 beaver
+bedbaser
 beer
 benchmarkfdrData2019
 betr
@@ -643,6 +670,7 @@ bigcurve
 bigrquerystorage
 binaryTimeSeries
 binnednp
+bioCancer
 bioOED
 bioPN
 biodbChebi
@@ -673,8 +701,11 @@ briskaR
 bsam
 bsem
 buzzMed
+cBioPortalData
 cairoDevice
 cam2model
+canceR
+cbaf
 cbird
 cblasr
 ccTutorial
@@ -682,7 +713,8 @@ ccmap
 cec2013
 cecs
 cellHTS2
-cellmig
+cellchatr
+ceres
 ceu1kg
 ceu1kgv
 ceuhm3
@@ -696,6 +728,7 @@ charmData
 chebpol
 cheung2010
 chimera
+chipseqDBData
 chroGPS
 chromstaR
 chromstaRData
@@ -711,6 +744,7 @@ cobindR
 codadiags
 colvR
 commons-math
+connectivity
 consensusDE
 contact
 corpus
@@ -721,7 +755,6 @@ cplexAPI
 cpp11tesseract
 cppRouting
 crestr
-crisprseekplus
 crmPack
 crossnma
 crplyr
@@ -744,14 +777,13 @@ dcmle
 ddgraph
 deTestSet
 debCAM
-decemedip
-decisions
 decon
 define
 delaunay
 dfdr
 dfpk
 dialectR
+dicomr
 dicomtk
 diffusr
 digitalDLSorteR
@@ -853,6 +885,7 @@ gconsensus
 gdalBindings
 gdalUtils
 gdmp
+gdscloud
 geecc
 gemtc
 genbankr
@@ -865,11 +898,13 @@ geoflow
 geometr
 geonet
 geoviz
+gesel
 gespeR
 getMet
 geuvStore
 gfilmm
 gfilogisreg
+ggmanh
 ggmosaic
 ggmotif
 ggsn
@@ -973,6 +1008,7 @@ kolmim
 kwb.hantush
 landmap
 landsat8
+lantern
 lapmix
 largeList
 lasso2
@@ -1010,7 +1046,6 @@ mclcar
 mcmcabn
 mcmsupply
 mcp
-medfit
 meltr
 metaArray
 metaX
@@ -1020,6 +1055,7 @@ metainsight
 metapack
 metaseqR
 methyAnalysis
+methylCC
 mfa
 miRNAss
 miRada
@@ -1052,7 +1088,6 @@ multdyn
 multiGSEA
 multiSight
 multibiplotGUI
-multicrispr
 mustashe
 mvnma
 n3d
@@ -1095,6 +1130,8 @@ osmplotr
 packagefinder
 pacu
 paleofire
+pamflow
+panpathAudit
 parathyroidSE
 pareg
 paropt
@@ -1108,11 +1145,11 @@ personograph
 perturbatr
 pexm
 pfocal
+pgen2gds
 phase1PRMD
 phase1RMD
 phenoCDM
 phenoDist
-phenomis
 physx
 pint
 pirouette
@@ -1130,7 +1167,6 @@ polyglot
 popRF
 popbayes
 postGIStools
-ppcseq
 ppiStats
 praatpicture
 precondition
@@ -1196,6 +1232,7 @@ resultant
 rgdal
 rgeos
 ribosomaldatabaseproject11.5MgDb
+rim
 riot
 rjags
 rknn
@@ -1209,6 +1246,7 @@ rollRegres
 rqubic
 rsat
 rsgeo
+rsolr
 rsqliteadmin
 rtsVis
 runibic
@@ -1238,6 +1276,7 @@ saps
 satscanMapper
 sbioPN
 scAnnotate
+scClassify
 scDECO
 scMET
 scRecover
@@ -1332,6 +1371,7 @@ tiledb
 timsr
 tm.plugin.mail
 tofsims
+tokr
 topmodel
 torchaudio
 trackr
@@ -1359,7 +1399,6 @@ vmsbase
 vol2birdR
 waddR
 walkability
-water
 waveTiling
 whisper
 wiseR
