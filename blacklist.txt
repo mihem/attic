@@ -1,6 +1,7 @@
 ABAEnrichment
 ADMMnet
 AGread
+APAlyzer
 APfun
 AROC
 ARTP2
@@ -13,9 +14,6 @@ AffyExpress
 AffyTiling
 AirSensor
 AlphaHull3D
-AnVIL
-AnVILPublish
-AnVILWorkflow
 AnaCoDa
 AneuFinder
 AneuFinderData
@@ -67,9 +65,8 @@ BiRewire
 BinQuasi
 BioIndex
 BioTrajectory
-BiocAzul
 BiocInstaller
-BiocMaintainerApp
+BiocSet
 Biolinv
 BitSeq
 Bmix
@@ -80,6 +77,7 @@ BulkSignalR
 CAMAN
 CBEA
 CCTpack
+CENTREprecomputed
 CGPfunctions
 CINdex
 CKMRpop
@@ -100,7 +98,9 @@ CancerInSilico
 CancerMutationAnalysis
 CausalKinetiX
 CellScore
+CelliD
 Cepo
+ChAMP
 ChIC
 ChIC.data
 ChIPComp
@@ -118,6 +118,7 @@ CopyNumber450k
 CopyNumber450kData
 Corbi
 CrypticIBDcheck
+CuratedAtlasQueryR
 CySA
 CytoTree
 DBChIP
@@ -136,26 +137,29 @@ DesignLibrary
 Director
 DistributionFitR
 DmelSGI
-DuoClustering2018
 EBASE
 EBglmnet
 ECctmc
 EDDA
 EDMeasure
 EMC
+ENmix
 EPP
 EWOC.Comb
+EasyCellType
 EasyqpcR
 EcoDiet
 EcoHydRology
 EnvExpInd
 EnviroStat
+EpiMix
 ExplainPrediction
 FEM
 FRESHD
 FairMclus
 FeNEU
 FindMyFriends
+Fletcher2013b
 FlowSorted.Blood.450k
 FlowSorted.DLPFC.450k
 FluvialTracer
@@ -175,10 +179,12 @@ GGdata
 GGtools
 GISSB
 GLIDE
-GNOSIS
+GNET2
 GOsummaries
 GOxploreR
+GSABenchmark
 GSEAlens
+GTEs
 GWmodelVis
 GaMaBioMD
 GenKern
@@ -212,6 +218,7 @@ IFAA
 IIVpredictor
 IMAS
 IOHexperimenter
+IONiseR
 IPPD
 ISR3
 IUPS
@@ -224,11 +231,11 @@ IsotopeR
 JAGStree
 JASPAR2022
 JMbayes
-JMbdirect
 JRF
 JointAI
 KSD
 KappaV
+KnowSeq
 L1mstate
 LABTNSCPSS
 LRBase.Ath.eg.db
@@ -258,6 +265,7 @@ MAGeCKFlute
 MAQCsubsetILM
 MBNMAdose
 MBNMAtime
+MEAT
 MEDITS
 MIGSAdata
 MIMOSA
@@ -273,6 +281,7 @@ MPTmultiverse
 MRH
 MSGFgui
 MSGFplus
+MSPrep
 MSstatsTMTPTM
 MafDb.ALL.wgs.phase1.release.v3.20101123
 MafDb.ALL.wgs.phase3.release.v5a.20130502
@@ -378,8 +387,11 @@ Melissa
 MeshesOperations
 MeshesTools
 MetaNeighbor
+MetaProViz
 Metab
 MetaboList
+MethReg
+MethylMix
 MigConnectivity
 MinBAR
 MineICA
@@ -469,6 +481,7 @@ RSAlgaeR
 RSCABS
 RSIP
 RSurvey
+RTCGA
 RTCGA.CNV
 RTCGA.PANCAN12
 RTCGA.RPPA
@@ -494,6 +507,7 @@ RcmdrPlugin.sutteForecastR
 Rcplex
 ReQON
 RefNet
+RegEnrich
 Repitools
 Replication
 Rgb
@@ -535,6 +549,7 @@ SLICER
 SMC
 SMMA
 SMME
+SNPhood
 SNPlocs.Hsapiens.dbSNP151.GRCh38
 SPODT
 SQLDataFrame
@@ -543,6 +558,7 @@ STAN
 STMedianPolish
 STRMPS
 STdeconvolve
+SVMDO
 SamplerCompare
 ScISI
 SeerMapper
@@ -556,6 +572,7 @@ SimRAD
 SingleCellSignalR
 SingleMoleculeFootprinting
 SiteAdapt
+SmartPhos
 SpNetPrep
 SpatialDDLS
 SpatialEpiApp
@@ -577,6 +594,7 @@ TSSi
 TSclust
 TSdist
 TSmisc
+TSstudio
 TileDBArray
 TileManager
 TimerQuant
@@ -588,6 +606,7 @@ TrajDataMining
 TransView
 Travel
 TreeBUGS
+TumourMethData
 TwoPhaseInd
 UHM
 UMR
@@ -639,6 +658,7 @@ bacistool
 baker
 bamdit
 barcodetrackR
+basecallQC
 baseflow
 baskoptr
 basksim
@@ -656,7 +676,6 @@ beachmat.tiledb
 beanz
 beautils
 beaver
-bedbaser
 beer
 benchmarkfdrData2019
 betr
@@ -670,9 +689,9 @@ bigcurve
 bigrquerystorage
 binaryTimeSeries
 binnednp
-bioCancer
 bioOED
 bioPN
+biobroom
 biodbChebi
 biodbHmdb
 biodbNcbi
@@ -701,17 +720,17 @@ briskaR
 bsam
 bsem
 buzzMed
-cBioPortalData
 cairoDevice
 cam2model
-canceR
-cbaf
 cbird
 cblasr
+ccImpute
 ccTutorial
 ccmap
+ccrepe
 cec2013
 cecs
+celda
 cellHTS2
 cellchatr
 ceres
@@ -728,7 +747,6 @@ charmData
 chebpol
 cheung2010
 chimera
-chipseqDBData
 chroGPS
 chromstaR
 chromstaRData
@@ -736,6 +754,7 @@ cisPath
 clogitLasso
 clpAPI
 clrng
+clustTMB
 clv
 cncaGUI
 coMET
@@ -749,6 +768,7 @@ consensusDE
 contact
 corpus
 cosimmr
+cosmosR
 coxinterval
 coxmeg
 cplexAPI
@@ -761,6 +781,7 @@ crplyr
 crrp
 ctpm
 cummeRbund
+customProDB
 cvxoptdes
 cytoDiv
 darts
@@ -778,6 +799,7 @@ ddgraph
 deTestSet
 debCAM
 decon
+decoupleR
 define
 delaunay
 dfdr
@@ -791,7 +813,9 @@ disk.frame
 div
 dmdScheme
 dna
+dnaEPICO
 doblin
+dorothea
 doublIn
 doubletrs
 downscaledl
@@ -804,6 +828,7 @@ durmod
 dynamicGraph
 dynatopmodel
 eSIR
+easier
 edci
 eddi
 edrGraphicalTools
@@ -840,12 +865,15 @@ facopy
 factorQR
 fasteraster
 fastmaRching
+fdaPDE
 fdars
+fedup
 fereg
 ffbase
 fieldRS
 fieldopt
 filters
+finnts
 fishflux
 flifo
 flightplanning
@@ -856,14 +884,17 @@ flowQ
 flowUtils
 fluidsynth
 focalCall
+forecastHybrid
 foster
 fpmoutliers
 ftnonpar
 fts
+furrowSeg
 futureheatwaves
 gCMAP
 gCMAPWeb
 gDefrag
+gINTomics
 gQTLBase
 gQTLstats
 gWidgets2RGtk2
@@ -925,9 +956,11 @@ gpuR
 granulator
 graphscan
 greengenes13.5MgDb
+gridmicrotex
 groupWQS
 growfunctions
 grr
+gsdensity
 gtop
 gwer
 gwsem
@@ -946,6 +979,7 @@ himach
 hipecR
 historicalborrow
 histry
+hmdbQuery
 hmma
 hmyriB36
 hoardeR
@@ -958,7 +992,9 @@ hom.Mm.inp.db
 hom.Rn.inp.db
 hom.Sc.inp.db
 homosapienDEE2CellScore
+hpAnnot
 hsdar
+hts
 hydrorecipes
 hyperbrick
 iBBiG
@@ -1038,6 +1074,7 @@ maigesPack
 manifoldsR
 mapReasy
 maptools
+martini
 maxEff
 maxTPR
 maxadjAUC
@@ -1078,6 +1115,7 @@ modiscloud
 morse
 morseDR
 mosbi
+motifcounter
 moveVis
 mpbart
 msaeHB
@@ -1101,6 +1139,7 @@ netOmics
 netZooR
 netbenchmark
 netcox
+netprioR
 networkBMA
 networkTomography
 nichetools
@@ -1135,8 +1174,10 @@ panpathAudit
 parathyroidSE
 pareg
 paropt
+partCNV
 partialAR
 partialCI
+pathMED
 pbdBASE
 pcnetmeta
 penPHcure
@@ -1146,6 +1187,7 @@ perturbatr
 pexm
 pfocal
 pgen2gds
+pgxRpi
 phase1PRMD
 phase1RMD
 phenoCDM
@@ -1156,6 +1198,7 @@ pirouette
 pivmet
 pkgndep
 places
+plaid
 plasFIA
 plateCore
 plethy
@@ -1173,6 +1216,7 @@ precondition
 predictionet
 presser
 prevalence
+progeny
 propr
 prot2D
 proteoQC
@@ -1211,6 +1255,7 @@ rTARDIS
 rWBclimate
 ragt2ridges
 rama
+randRotation
 rangemap
 rankUncertainty
 rapidxlsx
@@ -1246,11 +1291,11 @@ rollRegres
 rqubic
 rsat
 rsgeo
-rsolr
 rsqliteadmin
 rtsVis
 runibic
 runjags
+rvisual
 rvtk
 rxeval
 rxode2et
@@ -1282,6 +1327,7 @@ scMET
 scRecover
 scfetch
 scpm
+scviR
 sd2R
 sdStaf
 sdat
@@ -1310,6 +1356,7 @@ simmr
 simpleaffy
 simulatorZ
 single
+singleCellTK
 sirus
 sismonr
 skda
@@ -1327,19 +1374,25 @@ spNetwork
 spacey
 spade
 spanner
+sparrow
+sparselink
 sparselu
 sparsesurv
 spatstat.core
 spatzie
 spfrontier
 spiR
+spice
 spliceR
 spliceSites
 spt
 sqp
 squashinformr
 ss3sim
+ssPATHS
 ssifs
+stIHC
+stJoincount
 staRank
 stabreg
 stanette
@@ -1348,6 +1401,7 @@ stepwiseCM
 strm
 stylest
 sundialr
+supersigs
 support
 sutteForecastR
 swissMrP
@@ -1358,6 +1412,7 @@ synapterdata
 synaptome.db
 synergyfinder
 synlik
+tLOH
 tReeTraits
 tRophicPosition
 table1xls
@@ -1365,6 +1420,7 @@ talib
 targetscan.Hs.eg.db
 targetscan.Mm.eg.db
 tera
+thief
 tidycode
 tidytof
 tiledb
@@ -1390,6 +1446,7 @@ unmconf
 usearchlite
 vICC
 valse
+variplex
 vegdata
 vegtable
 vetools
@@ -1397,6 +1454,7 @@ visit
 vmeasur
 vmsbase
 vol2birdR
+volumr
 waddR
 walkability
 waveTiling
@@ -1409,6 +1467,7 @@ x12GUI
 xROI
 xpose.nlmixr
 xps
+xrnet
 xtensor
 yamaa
 yaqcaffy
@@ -1419,3 +1478,4 @@ zlibbioc
 zoib
 zonator
 zoon
+zuhttp
