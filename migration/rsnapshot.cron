@@ -1,5 +1,7 @@
 # Create a verified PostgreSQL dump before rsnapshot's daily rotation.
-55 3	* * *		root	/usr/local/sbin/backup-attic-postgresql
-0 4	* * *		root	/usr/bin/rsnapshot daily
-30 4	* * 0		root	/usr/bin/rsnapshot weekly
-0 5	1 * *		root	/usr/bin/rsnapshot monthly
+# All done before 01:00, when the weekly rsync_mzhlab.sh (Sunday) starts,
+# so its copy of /var/cache/rsnapshot never overlaps a rotation.
+25 0	* * *		root	/usr/local/sbin/backup-attic-postgresql
+30 0	* * *		root	/usr/bin/rsnapshot daily
+45 0	* * 0		root	/usr/bin/rsnapshot weekly
+55 0	1 * *		root	/usr/bin/rsnapshot monthly
